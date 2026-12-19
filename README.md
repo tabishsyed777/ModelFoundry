@@ -49,3 +49,47 @@ The app removes rows with a missing target, imputes feature missingness within e
 ## Limits
 
 This is a portfolio-scale tabular demo. It does not automatically detect leakage, choose a scientifically valid split for every dataset, tune hyperparameters, or guarantee future performance. Review the AI's target suggestion and explanation. Uploaded data and model files may contain sensitive information; keep them in an appropriately protected environment.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["ModelFoundry"]
+    root --> n0[".env.example: Project file"]
+    root --> n1["agent.py: Agent implementation"]
+    root --> n2["app.py: Application entrypoint"]
+    root --> n3["modelfoundry.py: Python source module"]
+    root --> n4["requirements.txt: Python dependency manifest"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `ModelFoundry` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 7 |
+| **Primary Languages** | Python (3) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.env.example` | File | 1 | Project file |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `agent.py` | File | 1 | Agent implementation |
+| `app.py` | File | 1 | Application entrypoint |
+| `modelfoundry.py` | File | 1 | Python source module |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
